@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ick-factor-v2';
+const CACHE_NAME = 'ick-factor-v3';
 const urlsToCache = [
   './',
   './index.html',
