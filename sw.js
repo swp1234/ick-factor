@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ick-factor-v4-bridge225-p20';
+const CACHE_NAME = 'ick-factor-v4-bridge225-p20-viral1';
 const urlsToCache = [
   './',
   './index.html',
